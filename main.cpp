@@ -16,7 +16,7 @@ const double INR_Parduoti  = 107.8546;
 
 int main() {
     int pasirinkimas;
-
+while (true) {
     cout << "$$$Valiutu Keitykla$$$" << endl;
     cout << "1. Palyginti valiutos kursa su euru" << endl;
     cout << "2. Pirkti valiuta (EUR -> pasirinkta valiuta)" << endl;
@@ -32,6 +32,7 @@ int main() {
         cout << "Pasirinkote valiutos pardavima." << endl;
     } else if (pasirinkimas == 4) {
         cout << "Programa baigiama." << endl;
+        break;
     } else {
         cout << "Neteisingas pasirinkimas." << endl;
     }
@@ -41,11 +42,11 @@ int main() {
         double bendrasKursas;
         double pirkimoKursas;
         double pardavimoKursas;
-         cout << endl << "Pasirinkite valiuta:" << endl;
-         cout << "1. GBP" << endl;
-         cout << "2. USD" << endl;
-         cout << "3. INR" << endl;
-         cout << "Jusu pasirinkimas: ";
+        cout << endl << "Pasirinkite valiuta:" << endl;
+        cout << "1. GBP" << endl;
+        cout << "2. USD" << endl;
+        cout << "3. INR" << endl;
+        cout << "Jusu pasirinkimas: ";
         cin >> valiutosPasirinkimas;
 
         if (valiutosPasirinkimas == 1) {
@@ -113,7 +114,8 @@ int main() {
                     cout << gautaValiuta << " INR" << endl;
                 }
             }
+        }
     }
-    }
+}
     return 0;
 }
